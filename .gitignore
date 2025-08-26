@@ -1,0 +1,84 @@
+# Visual Studio / .NET / MAUI / Xamarin common ignores
+
+## User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Build results
+[Bb]in/
+[Oo]bj/
+obj/
+bin/
+publish/
+
+## Visual Studio Code
+.vscode/
+
+## Rider / JetBrains
+.idea/
+*.sln.iml
+
+## NuGet
+*.nupkg
+.packages/
+.nuget/
+
+## OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## Logs and databases
+*.log
+*.ldb
+*.sqlite
+*.db
+
+## Crash reports, temp
+*.tmp
+*.temp
+~$*
+*.stackdump
+
+## Mono and Xamarin
+*.userprefs
+*.pidb
+*.pidb.meta
+*.mdb
+
+## iOS
+*.mobileprovision
+*.pfx
+*.cer
+*.der
+*.xcuserstate
+xcuserdata/
+DerivedData/
+*.app
+*.dSYM
+
+## Android / Gradle
+.gradle/
+local.properties
+**/gradle-wrapper.properties
+/.cxx/
+.externalNativeBuild/
+
+## Android signing keys
+*.keystore
+*.jks
+
+## Windows packaging / UWP
+AppPackages/
+*.appx
+*.msix
+*.appxbundle
+
+## Rider caches
+.idea/
+
+## Other
+.env
+.vs/

@@ -1,0 +1,47 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    x:Class="AwesomeMAUIApp.MainPage"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    Title="01 Laboratory Exercise 1">
+
+    <Grid>
+        <AbsoluteLayout x:Name="BackgroundLayout" />
+
+        <Grid>
+            <Label
+                x:Name="DisplayLbl"
+                Text=""
+                HorizontalOptions="Center"
+                VerticalOptions="Center"
+                FontAttributes="Bold"
+                FontSize="36"
+                Opacity="0"
+                LineBreakMode="WordWrap"
+                HorizontalTextAlignment="Center"
+                Margin="20,0" />
+
+            <StackLayout
+                VerticalOptions="End"
+                HorizontalOptions="Center"
+                Spacing="6"
+                Margin="0,0,0,28">
+
+                <Entry
+                    x:Name="MsgTxt"
+                    Placeholder="Type something here"
+                    HorizontalOptions="Center"
+                    WidthRequest="340"
+                    MaxLength="50"
+                    TextChanged="OnEntryTextChanged" />
+
+                <Label
+                    x:Name="CountLbl"
+                    Text="0/15"
+                    FontSize="12"
+                    HorizontalOptions="Center"
+                    Opacity="0.85" />
+            </StackLayout>
+        </Grid>
+    </Grid>
+</ContentPage>
